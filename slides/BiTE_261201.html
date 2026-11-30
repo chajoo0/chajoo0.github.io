@@ -498,7 +498,7 @@ margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
       var head = document.getElementsByTagName("head")[0];
       var link = document.createElement("link");
       link.rel = "stylesheet";
-      link.href = "katex/katex.min.css";
+      link.href = "https://cdn.jsdelivr.net/npm/katex@0.13.11/dist/katex.min.css";
       head.appendChild(link);
       
       function renderMathElements() {
@@ -522,7 +522,7 @@ margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
       }
 
       var script = document.createElement("script");
-      script.src = "katex/katex.min.js";
+      script.src = "https://cdn.jsdelivr.net/npm/katex@0.13.11/dist/katex.min.js";
       script.onload = renderMathElements;
       
       // Check for RequireJS and AMD detection as it conflicts with KaTeX loading.
